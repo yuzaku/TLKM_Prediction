@@ -1,0 +1,4 @@
+Algoritma,Best_Val_Loss,Execution_Time,Best_Params
+TPE,-0.9035730461279551,1390.64,"{'num_hidden_layers': 2, 'd_model': 64, 'master_dropout': 0.16, 'attention_dropout': 0.04, 'learning_rate': 0.001, 'num_attention_heads': 4, 'ffn_dim': 256}"
+Random_Search,-0.8433440128962199,1087.76,"{'num_hidden_layers': 3, 'd_model': 64, 'master_dropout': 0.15000000000000002, 'attention_dropout': 0.01, 'learning_rate': 0.001, 'num_attention_heads': 2, 'ffn_dim': 128}"
+GA,-0.9012341101964315,1175.84,"{'num_hidden_layers': 3, 'd_model': 128, 'master_dropout': 0.1, 'attention_dropout': 0.09, 'learning_rate': 0.001, 'num_attention_heads': 4, 'ffn_dim': 512}"
